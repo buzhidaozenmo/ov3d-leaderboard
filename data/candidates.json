@@ -1,5 +1,35 @@
 [
   {
+    "id": "2612.02234",
+    "tracks": [
+      "ov",
+      "multi_view"
+    ],
+    "arxiv_id": "2612.02234",
+    "title": "ENACT: Single-Image Human-Scene Interaction Motion from Language via Foundation-Model Orchestration",
+    "authors": [
+      "Sreehari Rajan",
+      "Kunal Bhosikar",
+      "Charu Sharma",
+      "Nikos Athanasiou"
+    ],
+    "published": "2026-12-01",
+    "url": "https://arxiv.org/abs/2612.02234",
+    "venue_hint": "NeurIPS",
+    "matched_keywords": [
+      "open-vocab",
+      "open-vocabulary",
+      "text prompt",
+      "vision-language",
+      "zero-shot"
+    ],
+    "score": 14,
+    "found_at": "2026-12-03 06:23",
+    "status": "pending",
+    "source": "arxiv",
+    "abstract_snippet": "Given a single image of a room and a text prompt, producing a 3D motion sequence of a virtual person performing the described action is out of reach for existing methods. Scene-conditioned methods need hours of paired (scene, motion, language) capture. Zero-shot methods need a pre-scanned 3D scene. Image-based methods "
+  },
+  {
     "id": "2611.32716",
     "tracks": [
       "ov",
