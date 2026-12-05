@@ -1,10 +1,10 @@
 /* 本文件由 scripts/build.py 生成，请勿手工编辑。 */
 window.OV3D_DATA = {
   "schema_version": 1,
-  "generated_at": "2026-12-04 09:43",
+  "generated_at": "2026-12-05 16:46",
   "data_updated_at": "2026-11-10",
-  "last_checked": "2026-12-04 09:43",
-  "next_check": "2026-12-05 09:00",
+  "last_checked": "2026-12-05 16:46",
+  "next_check": "2026-12-06 09:00",
   "last_error": null,
   "benchmarks": [
     {
@@ -2525,13 +2525,28 @@ window.OV3D_DATA = {
     "papers": 23,
     "unique_papers": 19,
     "results": 50,
-    "pending": 1,
+    "pending": 2,
     "open_vocab": 17,
     "few_label": 1,
     "fully_supervised": 4,
     "transfer_baseline": 1
   },
   "pending": [
+    {
+      "id": "2612.06017",
+      "title": "Point Clustering Encoders",
+      "arxiv_id": "2612.06017",
+      "url": "https://arxiv.org/abs/2612.06017",
+      "found_at": "2026-12-05 16:46",
+      "keywords": [
+        "open-vocab",
+        "open-vocabulary"
+      ],
+      "venue_hint": "",
+      "tracks": [
+        "ov"
+      ]
+    },
     {
       "id": "2612.02234",
       "title": "ENACT: Single-Image Human-Scene Interaction Motion from Language via Foundation-Model Orchestration",

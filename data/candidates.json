@@ -1,5 +1,34 @@
 [
   {
+    "id": "2612.06017",
+    "tracks": [
+      "ov"
+    ],
+    "arxiv_id": "2612.06017",
+    "title": "Point Clustering Encoders",
+    "authors": [
+      "Evangelos Chatzipantazis",
+      "Guillem Brasó",
+      "Cristiano Saltori",
+      "Sérgio Agostinho",
+      "Kostas Daniilidis",
+      "Aljoša Ošep",
+      "Laura Leal-Taixé"
+    ],
+    "published": "2026-12-03",
+    "url": "https://arxiv.org/abs/2612.06017",
+    "venue_hint": "",
+    "matched_keywords": [
+      "open-vocab",
+      "open-vocabulary"
+    ],
+    "score": 8,
+    "found_at": "2026-12-05 16:46",
+    "status": "pending",
+    "source": "arxiv",
+    "abstract_snippet": "Learning expressive and transferable representations from unstructured 3D data remains a fundamental challenge. Existing backbones rely on symmetric U-Net architectures with large parametric decoders and feature skip connections. While successful in 2D, these designs need rethinking for the 3D domain, where point coord"
+  },
+  {
     "id": "2612.02234",
     "tracks": [
       "ov",
