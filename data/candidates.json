@@ -24,9 +24,11 @@
     ],
     "score": 8,
     "found_at": "2026-12-05 16:46",
-    "status": "pending",
+    "status": "rejected",
     "source": "arxiv",
-    "abstract_snippet": "Learning expressive and transferable representations from unstructured 3D data remains a fundamental challenge. Existing backbones rely on symmetric U-Net architectures with large parametric decoders and feature skip connections. While successful in 2D, these designs need rethinking for the 3D domain, where point coord"
+    "abstract_snippet": "Learning expressive and transferable representations from unstructured 3D data remains a fundamental challenge. Existing backbones rely on symmetric U-Net architectures with large parametric decoders and feature skip connections. While successful in 2D, these designs need rethinking for the 3D domain, where point coord",
+    "note": "3D 点云骨干/表征学习（Point Clustering Encoders），不是多视角 2D→3D 分割方法；没有 2D 特征投影与融合管线。",
+    "reviewed_at": "2026-12-06"
   },
   {
     "id": "2612.02234",
@@ -54,9 +56,11 @@
     ],
     "score": 14,
     "found_at": "2026-12-03 06:23",
-    "status": "pending",
+    "status": "rejected",
     "source": "arxiv",
-    "abstract_snippet": "Given a single image of a room and a text prompt, producing a 3D motion sequence of a virtual person performing the described action is out of reach for existing methods. Scene-conditioned methods need hours of paired (scene, motion, language) capture. Zero-shot methods need a pre-scanned 3D scene. Image-based methods "
+    "abstract_snippet": "Given a single image of a room and a text prompt, producing a 3D motion sequence of a virtual person performing the described action is out of reach for existing methods. Scene-conditioned methods need hours of paired (scene, motion, language) capture. Zero-shot methods need a pre-scanned 3D scene. Image-based methods ",
+    "note": "单图人体-场景交互动作生成（HSI motion），不是 3D 语义/实例分割，无本榜指标。",
+    "reviewed_at": "2026-12-06"
   },
   {
     "id": "2611.32716",
