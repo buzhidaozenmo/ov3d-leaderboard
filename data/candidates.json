@@ -1,5 +1,63 @@
 [
   {
+    "id": "2612.11650",
+    "tracks": [
+      "ov"
+    ],
+    "arxiv_id": "2612.11650",
+    "title": "From Words to Rows: Prompt-Conditioned Real-Time Semantic Mapping for Agricultural Robots",
+    "authors": [
+      "Travimadox Webb",
+      "Paul Amayo",
+      "Talifhani Nemaangani"
+    ],
+    "published": "2026-12-07",
+    "url": "https://arxiv.org/abs/2612.11650",
+    "venue_hint": "",
+    "matched_keywords": [
+      "open-vocab",
+      "open-vocabulary"
+    ],
+    "score": 8,
+    "found_at": "2026-12-08 19:37",
+    "status": "pending",
+    "source": "arxiv",
+    "abstract_snippet": "Plant-level agricultural tasks require maps that preserve crop geometry while remaining adaptable to changes in crop type, growth stage, and deployment objective. Conventional semantic mapping systems typically inherit a fixed detector vocabulary, while many open-vocabulary perception models remain too computationally "
+  },
+  {
+    "id": "2612.10935",
+    "tracks": [
+      "ov",
+      "multi_view"
+    ],
+    "arxiv_id": "2612.10935",
+    "title": "ManyUp: Multi-View Any Feature Upsampling",
+    "authors": [
+      "Hyeonseo Yu",
+      "Hyunah Ko",
+      "Mungyeom Kim",
+      "Jaewoo Jung",
+      "Honggyu An",
+      "Minseop Kwak",
+      "Jisang Han",
+      "Yeji Choi"
+    ],
+    "published": "2026-12-04",
+    "url": "https://arxiv.org/abs/2612.10935",
+    "venue_hint": "",
+    "matched_keywords": [
+      "open-vocab",
+      "open-vocabulary",
+      "open-world",
+      "zero-shot"
+    ],
+    "score": 12,
+    "found_at": "2026-12-08 19:37",
+    "status": "pending",
+    "source": "arxiv",
+    "abstract_snippet": "Lifting 2D features from pretrained visual foundation models (VFMs) onto reconstructed 3D geometry is a compelling paradigm for open-world 3D scene understanding, yet it faces two tightly coupled challenges: coarse patch resolution and cross-view inconsistency. Existing approaches address these issues in isolation. We "
+  },
+  {
     "id": "2612.06017",
     "tracks": [
       "ov"

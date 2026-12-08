@@ -1,10 +1,10 @@
 /* 本文件由 scripts/build.py 生成，请勿手工编辑。 */
 window.OV3D_DATA = {
   "schema_version": 1,
-  "generated_at": "2026-12-07 17:25",
+  "generated_at": "2026-12-08 19:37",
   "data_updated_at": "2026-11-10",
-  "last_checked": "2026-12-07 17:25",
-  "next_check": "2026-12-08 09:00",
+  "last_checked": "2026-12-08 19:37",
+  "next_check": "2026-12-09 09:00",
   "last_error": null,
   "benchmarks": [
     {
@@ -1819,7 +1819,7 @@ window.OV3D_DATA = {
     },
     "counts": {
       "methods": 7,
-      "pending": 0
+      "pending": 1
     }
   },
   "supplement": {
@@ -2525,13 +2525,47 @@ window.OV3D_DATA = {
     "papers": 23,
     "unique_papers": 19,
     "results": 50,
-    "pending": 0,
+    "pending": 2,
     "open_vocab": 17,
     "few_label": 1,
     "fully_supervised": 4,
     "transfer_baseline": 1
   },
-  "pending": [],
+  "pending": [
+    {
+      "id": "2612.11650",
+      "title": "From Words to Rows: Prompt-Conditioned Real-Time Semantic Mapping for Agricultural Robots",
+      "arxiv_id": "2612.11650",
+      "url": "https://arxiv.org/abs/2612.11650",
+      "found_at": "2026-12-08 19:37",
+      "keywords": [
+        "open-vocab",
+        "open-vocabulary"
+      ],
+      "venue_hint": "",
+      "tracks": [
+        "ov"
+      ]
+    },
+    {
+      "id": "2612.10935",
+      "title": "ManyUp: Multi-View Any Feature Upsampling",
+      "arxiv_id": "2612.10935",
+      "url": "https://arxiv.org/abs/2612.10935",
+      "found_at": "2026-12-08 19:37",
+      "keywords": [
+        "open-vocab",
+        "open-vocabulary",
+        "open-world",
+        "zero-shot"
+      ],
+      "venue_hint": "",
+      "tracks": [
+        "ov",
+        "multi_view"
+      ]
+    }
+  ],
   "changelog": [
     {
       "at": "2026-11-10 09:45",
