@@ -1,5 +1,32 @@
 [
   {
+    "id": "2612.15166",
+    "tracks": [
+      "ov"
+    ],
+    "arxiv_id": "2612.15166",
+    "title": "Chord: Unifying Gaussian Splat and Point Cloud Pretraining via Semantics and Instance Grouping",
+    "authors": [
+      "Yue Li",
+      "Linning Xu",
+      "Martin R. Oswald",
+      "Theo Gevers"
+    ],
+    "published": "2026-12-09",
+    "url": "https://arxiv.org/abs/2612.15166",
+    "venue_hint": "",
+    "matched_keywords": [
+      "open-vocab",
+      "open-vocabulary",
+      "vision-language"
+    ],
+    "score": 10,
+    "found_at": "2026-12-10 23:02",
+    "status": "pending",
+    "source": "arxiv",
+    "abstract_snippet": "We introduce Chord, a joint pretraining framework that learns semantic features from image foundation models together with explicit 3D instance grouping across Gaussian splats and point clouds. The encoder combines a common attribute stream with a Gaussian-specific stream and learns from heterogeneous real and syntheti"
+  },
+  {
     "id": "2612.11650",
     "tracks": [
       "ov"

@@ -1,10 +1,10 @@
 /* 本文件由 scripts/build.py 生成，请勿手工编辑。 */
 window.OV3D_DATA = {
   "schema_version": 1,
-  "generated_at": "2026-12-09 20:19",
+  "generated_at": "2026-12-10 23:02",
   "data_updated_at": "2026-11-10",
-  "last_checked": "2026-12-09 20:19",
-  "next_check": "2026-12-10 09:00",
+  "last_checked": "2026-12-10 23:02",
+  "next_check": "2026-12-11 09:00",
   "last_error": null,
   "benchmarks": [
     {
@@ -2525,13 +2525,29 @@ window.OV3D_DATA = {
     "papers": 23,
     "unique_papers": 19,
     "results": 50,
-    "pending": 2,
+    "pending": 3,
     "open_vocab": 17,
     "few_label": 1,
     "fully_supervised": 4,
     "transfer_baseline": 1
   },
   "pending": [
+    {
+      "id": "2612.15166",
+      "title": "Chord: Unifying Gaussian Splat and Point Cloud Pretraining via Semantics and Instance Grouping",
+      "arxiv_id": "2612.15166",
+      "url": "https://arxiv.org/abs/2612.15166",
+      "found_at": "2026-12-10 23:02",
+      "keywords": [
+        "open-vocab",
+        "open-vocabulary",
+        "vision-language"
+      ],
+      "venue_hint": "",
+      "tracks": [
+        "ov"
+      ]
+    },
     {
       "id": "2612.11650",
       "title": "From Words to Rows: Prompt-Conditioned Real-Time Semantic Mapping for Agricultural Robots",
