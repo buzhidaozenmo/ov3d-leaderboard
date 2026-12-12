@@ -1,8 +1,8 @@
 /* 本文件由 scripts/build.py 生成，请勿手工编辑。 */
 window.OV3D_DATA = {
   "schema_version": 1,
-  "generated_at": "2026-12-12 00:06",
-  "data_updated_at": "2026-11-10",
+  "generated_at": "2026-12-12 10:00",
+  "data_updated_at": "2026-12-12",
   "last_checked": "2026-12-12 00:06",
   "next_check": "2026-12-13 09:00",
   "last_error": null,
@@ -1275,6 +1275,59 @@ window.OV3D_DATA = {
       "tracks": [
         "ov"
       ]
+    },
+    {
+      "id": "manyup-openscene",
+      "method": "ManyUp + OpenScene (LS, 3D Distill)",
+      "group": "open_vocab",
+      "supervision": "zero_shot",
+      "paper": {
+        "title": "ManyUp: Multi-View Any Feature Upsampling",
+        "authors": [
+          "Hyeonseo Yu",
+          "Hyunah Ko",
+          "Mungyeom Kim",
+          "et al."
+        ],
+        "year": 2026,
+        "venue": "arXiv preprint 2026",
+        "venue_type": "preprint",
+        "arxiv_id": "2612.10935",
+        "doi": null,
+        "url": "https://arxiv.org/abs/2612.10935",
+        "code_url": "https://github.com/cvlab-kaist/ManyUp",
+        "open_source": "yes"
+      },
+      "protocol": {
+        "family": "3d_only",
+        "text_encoder": "LSeg",
+        "notes": "作为多视角特征上采样/聚合模块接入 OpenScene 管线；Table 12 的 +3D distill 结果"
+      },
+      "results": {
+        "scannet_v2": {
+          "miou": 54.29,
+          "macc": 66.59,
+          "source": "ManyUp, arXiv 2026, Tab.12",
+          "source_kind": "primary",
+          "locator": "Table 12"
+        }
+      },
+      "verified": true,
+      "verified_at": "2026-12-12",
+      "added_at": "2026-12-12",
+      "tags": [],
+      "tracks": [
+        "ov",
+        "multi_view"
+      ],
+      "mv": {
+        "teacher_2d": "LSeg",
+        "correspondence": "3D pointmap 隐式对应 + 多视角特征聚合",
+        "fusion": "单次前向上采样 + 跨视图注意力聚合",
+        "stage_3d": "3d_distill",
+        "student_3d": "OpenScene 3D 模型",
+        "variant_note": "Table 12 的 +3D distill；纯 2D fusion 为 50.04 / 62.79"
+      }
     }
   ],
   "ranks": {
@@ -1287,15 +1340,16 @@ window.OV3D_DATA = {
       "ggsd": 6,
       "geoze": 7,
       "cua-o3d": 8,
-      "openscene-ls-ensemble": 9,
-      "dma-os": 10,
-      "openscene-ls-3d": 11,
-      "diff2scene": 12,
-      "openscene-os-ensemble": 13,
-      "openscene-os-3d": 14,
-      "clip-fo3d": 15,
-      "clip2scene": 16,
-      "pla": 17
+      "manyup-openscene": 9,
+      "openscene-ls-ensemble": 10,
+      "dma-os": 11,
+      "openscene-ls-3d": 12,
+      "diff2scene": 13,
+      "openscene-os-ensemble": 14,
+      "openscene-os-3d": 15,
+      "clip-fo3d": 16,
+      "clip2scene": 17,
+      "pla": 18
     },
     "nuscenes": {
       "geoguide": 1,
@@ -1785,6 +1839,59 @@ window.OV3D_DATA = {
           "student_3d": "3D 学生网络（原论文）",
           "variant_note": "约 1.5% 三维标签，仅作参考，不参与排名"
         }
+      },
+      {
+        "id": "manyup-openscene",
+        "method": "ManyUp + OpenScene (LS, 3D Distill)",
+        "group": "open_vocab",
+        "supervision": "zero_shot",
+        "paper": {
+          "title": "ManyUp: Multi-View Any Feature Upsampling",
+          "authors": [
+            "Hyeonseo Yu",
+            "Hyunah Ko",
+            "Mungyeom Kim",
+            "et al."
+          ],
+          "year": 2026,
+          "venue": "arXiv preprint 2026",
+          "venue_type": "preprint",
+          "arxiv_id": "2612.10935",
+          "doi": null,
+          "url": "https://arxiv.org/abs/2612.10935",
+          "code_url": "https://github.com/cvlab-kaist/ManyUp",
+          "open_source": "yes"
+        },
+        "protocol": {
+          "family": "3d_only",
+          "text_encoder": "LSeg",
+          "notes": "作为多视角特征上采样/聚合模块接入 OpenScene 管线；Table 12 的 +3D distill 结果"
+        },
+        "results": {
+          "scannet_v2": {
+            "miou": 54.29,
+            "macc": 66.59,
+            "source": "ManyUp, arXiv 2026, Tab.12",
+            "source_kind": "primary",
+            "locator": "Table 12"
+          }
+        },
+        "verified": true,
+        "verified_at": "2026-12-12",
+        "added_at": "2026-12-12",
+        "tags": [],
+        "tracks": [
+          "ov",
+          "multi_view"
+        ],
+        "mv": {
+          "teacher_2d": "LSeg",
+          "correspondence": "3D pointmap 隐式对应 + 多视角特征聚合",
+          "fusion": "单次前向上采样 + 跨视图注意力聚合",
+          "stage_3d": "3d_distill",
+          "student_3d": "OpenScene 3D 模型",
+          "variant_note": "Table 12 的 +3D distill；纯 2D fusion 为 50.04 / 62.79"
+        }
       }
     ],
     "ranks": {
@@ -1793,8 +1900,9 @@ window.OV3D_DATA = {
         "sas-stage2": 2,
         "ggsd": 3,
         "cua-o3d": 4,
-        "openscene-ls-ensemble": 5,
-        "openscene-os-ensemble": 6
+        "manyup-openscene": 5,
+        "openscene-ls-ensemble": 6,
+        "openscene-os-ensemble": 7
       },
       "nuscenes": {
         "geoguide": 1,
@@ -1818,8 +1926,8 @@ window.OV3D_DATA = {
       "matterport3d": 51.9
     },
     "counts": {
-      "methods": 7,
-      "pending": 1
+      "methods": 8,
+      "pending": 0
     }
   },
   "supplement": {
@@ -2522,67 +2630,22 @@ window.OV3D_DATA = {
     }
   },
   "counts": {
-    "papers": 23,
-    "unique_papers": 19,
-    "results": 50,
-    "pending": 3,
-    "open_vocab": 17,
+    "papers": 24,
+    "unique_papers": 20,
+    "results": 51,
+    "pending": 0,
+    "open_vocab": 18,
     "few_label": 1,
     "fully_supervised": 4,
     "transfer_baseline": 1
   },
-  "pending": [
-    {
-      "id": "2612.15166",
-      "title": "Chord: Unifying Gaussian Splat and Point Cloud Pretraining via Semantics and Instance Grouping",
-      "arxiv_id": "2612.15166",
-      "url": "https://arxiv.org/abs/2612.15166",
-      "found_at": "2026-12-10 23:02",
-      "keywords": [
-        "open-vocab",
-        "open-vocabulary",
-        "vision-language"
-      ],
-      "venue_hint": "",
-      "tracks": [
-        "ov"
-      ]
-    },
-    {
-      "id": "2612.11650",
-      "title": "From Words to Rows: Prompt-Conditioned Real-Time Semantic Mapping for Agricultural Robots",
-      "arxiv_id": "2612.11650",
-      "url": "https://arxiv.org/abs/2612.11650",
-      "found_at": "2026-12-08 19:37",
-      "keywords": [
-        "open-vocab",
-        "open-vocabulary"
-      ],
-      "venue_hint": "",
-      "tracks": [
-        "ov"
-      ]
-    },
-    {
-      "id": "2612.10935",
-      "title": "ManyUp: Multi-View Any Feature Upsampling",
-      "arxiv_id": "2612.10935",
-      "url": "https://arxiv.org/abs/2612.10935",
-      "found_at": "2026-12-08 19:37",
-      "keywords": [
-        "open-vocab",
-        "open-vocabulary",
-        "open-world",
-        "zero-shot"
-      ],
-      "venue_hint": "",
-      "tracks": [
-        "ov",
-        "multi_view"
-      ]
-    }
-  ],
+  "pending": [],
   "changelog": [
+    {
+      "at": "2026-12-12 10:10",
+      "kind": "data",
+      "summary": "新增 ManyUp（多视角特征上采样/聚合，OpenScene 协议 3D distill）：ScanNet v2 54.29 mIoU。"
+    },
     {
       "at": "2026-11-10 09:45",
       "kind": "page",
