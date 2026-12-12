@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-09",
+  "updated_at": "2026-12-12",
   "benchmarks": [
     {
       "key": "scannet_v2",
@@ -1264,6 +1264,59 @@
       "tracks": [
         "ov"
       ]
+    },
+    {
+      "id": "manyup-openscene",
+      "method": "ManyUp + OpenScene (LS, 3D Distill)",
+      "group": "open_vocab",
+      "supervision": "zero_shot",
+      "paper": {
+        "title": "ManyUp: Multi-View Any Feature Upsampling",
+        "authors": [
+          "Hyeonseo Yu",
+          "Hyunah Ko",
+          "Mungyeom Kim",
+          "et al."
+        ],
+        "year": 2026,
+        "venue": "arXiv preprint 2026",
+        "venue_type": "preprint",
+        "arxiv_id": "2612.10935",
+        "doi": null,
+        "url": "https://arxiv.org/abs/2612.10935",
+        "code_url": "https://github.com/cvlab-kaist/ManyUp",
+        "open_source": "yes"
+      },
+      "protocol": {
+        "family": "3d_only",
+        "text_encoder": "LSeg",
+        "notes": "作为多视角特征上采样/聚合模块接入 OpenScene 管线；Table 12 的 +3D distill 结果"
+      },
+      "results": {
+        "scannet_v2": {
+          "miou": 54.29,
+          "macc": 66.59,
+          "source": "ManyUp, arXiv 2026, Tab.12",
+          "source_kind": "primary",
+          "locator": "Table 12"
+        }
+      },
+      "verified": true,
+      "verified_at": "2026-12-12",
+      "added_at": "2026-12-12",
+      "tags": [],
+      "tracks": [
+        "ov",
+        "multi_view"
+      ],
+      "mv": {
+        "teacher_2d": "LSeg",
+        "correspondence": "3D pointmap 隐式对应 + 多视角特征聚合",
+        "fusion": "单次前向上采样 + 跨视图注意力聚合",
+        "stage_3d": "3d_distill",
+        "student_3d": "OpenScene 3D 模型",
+        "variant_note": "Table 12 的 +3D distill；纯 2D fusion 为 50.04 / 62.79"
+      }
     }
   ]
 }
