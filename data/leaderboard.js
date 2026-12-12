@@ -1,9 +1,9 @@
 /* 本文件由 scripts/build.py 生成，请勿手工编辑。 */
 window.OV3D_DATA = {
   "schema_version": 1,
-  "generated_at": "2026-12-12 10:00",
+  "generated_at": "2026-12-12 23:20",
   "data_updated_at": "2026-12-12",
-  "last_checked": "2026-12-12 00:06",
+  "last_checked": "2026-12-12 23:20",
   "next_check": "2026-12-13 09:00",
   "last_error": null,
   "benchmarks": [
