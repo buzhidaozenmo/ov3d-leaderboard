@@ -22,9 +22,11 @@
     ],
     "score": 10,
     "found_at": "2026-12-10 23:02",
-    "status": "pending",
+    "status": "rejected",
     "source": "arxiv",
-    "abstract_snippet": "We introduce Chord, a joint pretraining framework that learns semantic features from image foundation models together with explicit 3D instance grouping across Gaussian splats and point clouds. The encoder combines a common attribute stream with a Gaussian-specific stream and learns from heterogeneous real and syntheti"
+    "abstract_snippet": "We introduce Chord, a joint pretraining framework that learns semantic features from image foundation models together with explicit 3D instance grouping across Gaussian splats and point clouds. The encoder combines a common attribute stream with a Gaussian-specific stream and learns from heterogeneous real and syntheti",
+    "note": "高斯/点云联合预训练骨干（语义+实例分组），不是多视角 2D→3D 投影融合管线；无本榜的直接结果。",
+    "reviewed_at": "2026-12-12"
   },
   {
     "id": "2612.11650",
@@ -47,9 +49,11 @@
     ],
     "score": 8,
     "found_at": "2026-12-08 19:37",
-    "status": "pending",
+    "status": "rejected",
     "source": "arxiv",
-    "abstract_snippet": "Plant-level agricultural tasks require maps that preserve crop geometry while remaining adaptable to changes in crop type, growth stage, and deployment objective. Conventional semantic mapping systems typically inherit a fixed detector vocabulary, while many open-vocabulary perception models remain too computationally "
+    "abstract_snippet": "Plant-level agricultural tasks require maps that preserve crop geometry while remaining adaptable to changes in crop type, growth stage, and deployment objective. Conventional semantic mapping systems typically inherit a fixed detector vocabulary, while many open-vocabulary perception models remain too computationally ",
+    "note": "农业机器人 BEV 语义建图，不是室内/驾驶三数据集的 3D 语义或实例分割。",
+    "reviewed_at": "2026-12-12"
   },
   {
     "id": "2612.10935",
@@ -80,9 +84,11 @@
     ],
     "score": 12,
     "found_at": "2026-12-08 19:37",
-    "status": "pending",
+    "status": "verified",
     "source": "arxiv",
-    "abstract_snippet": "Lifting 2D features from pretrained visual foundation models (VFMs) onto reconstructed 3D geometry is a compelling paradigm for open-world 3D scene understanding, yet it faces two tightly coupled challenges: coarse patch resolution and cross-view inconsistency. Existing approaches address these issues in isolation. We "
+    "abstract_snippet": "Lifting 2D features from pretrained visual foundation models (VFMs) onto reconstructed 3D geometry is a compelling paradigm for open-world 3D scene understanding, yet it faces two tightly coupled challenges: coarse patch resolution and cross-view inconsistency. Existing approaches address these issues in isolation. We ",
+    "note": "相关：多视角 VFM 特征上采样/聚合，OpenScene 协议 3D distill 在 ScanNet 上 54.29 mIoU；已作为「ManyUp + OpenScene」加入语义榜。",
+    "reviewed_at": "2026-12-12"
   },
   {
     "id": "2612.06017",
