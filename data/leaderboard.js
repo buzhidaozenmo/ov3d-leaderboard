@@ -1,10 +1,10 @@
 /* 本文件由 scripts/build.py 生成，请勿手工编辑。 */
 window.OV3D_DATA = {
   "schema_version": 1,
-  "generated_at": "2026-12-13 22:12",
+  "generated_at": "2026-12-14 23:15",
   "data_updated_at": "2026-12-12",
-  "last_checked": "2026-12-13 22:12",
-  "next_check": "2026-12-14 09:00",
+  "last_checked": "2026-12-14 23:15",
+  "next_check": "2026-12-15 09:00",
   "last_error": null,
   "benchmarks": [
     {
@@ -1927,7 +1927,7 @@ window.OV3D_DATA = {
     },
     "counts": {
       "methods": 8,
-      "pending": 0
+      "pending": 1
     }
   },
   "supplement": {
@@ -2633,13 +2633,31 @@ window.OV3D_DATA = {
     "papers": 24,
     "unique_papers": 20,
     "results": 51,
-    "pending": 0,
+    "pending": 1,
     "open_vocab": 18,
     "few_label": 1,
     "fully_supervised": 4,
     "transfer_baseline": 1
   },
-  "pending": [],
+  "pending": [
+    {
+      "id": "2612.17922",
+      "title": "Training-Free Open-Vocabulary Dense Mapping with Exchanged Semantic-Geometric Proposal-Verification",
+      "arxiv_id": "2612.17922",
+      "url": "https://arxiv.org/abs/2612.17922",
+      "found_at": "2026-12-14 23:15",
+      "keywords": [
+        "open-vocab",
+        "open-vocabulary",
+        "vision-language"
+      ],
+      "venue_hint": "",
+      "tracks": [
+        "ov",
+        "multi_view"
+      ]
+    }
+  ],
   "changelog": [
     {
       "at": "2026-12-12 10:10",

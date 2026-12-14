@@ -1,5 +1,36 @@
 [
   {
+    "id": "2612.17922",
+    "tracks": [
+      "ov",
+      "multi_view"
+    ],
+    "arxiv_id": "2612.17922",
+    "title": "Training-Free Open-Vocabulary Dense Mapping with Exchanged Semantic-Geometric Proposal-Verification",
+    "authors": [
+      "Siqi Tan",
+      "Jan Quenzel",
+      "Benjamin Aaron Snowdon",
+      "Yuhao Zhang",
+      "Dongjiao He",
+      "Daniele De Martini",
+      "Maurice Fallon"
+    ],
+    "published": "2026-12-11",
+    "url": "https://arxiv.org/abs/2612.17922",
+    "venue_hint": "",
+    "matched_keywords": [
+      "open-vocab",
+      "open-vocabulary",
+      "vision-language"
+    ],
+    "score": 8,
+    "found_at": "2026-12-14 23:15",
+    "status": "pending",
+    "source": "arxiv",
+    "abstract_snippet": "Large-scale dense metric 3D semantic mapping requires accurate geometry and generalizable semantics, which are difficult to achieve simultaneously with a single model or objective. Existing approaches either tightly couple semantics and geometry, compromising geometric accuracy and long-sequence scalability, or keep th"
+  },
+  {
     "id": "2612.15166",
     "tracks": [
       "ov"
