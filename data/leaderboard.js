@@ -1,10 +1,10 @@
 /* 本文件由 scripts/build.py 生成，请勿手工编辑。 */
 window.OV3D_DATA = {
   "schema_version": 1,
-  "generated_at": "2026-12-28 15:42",
+  "generated_at": "2026-12-29 15:53",
   "data_updated_at": "2026-12-12",
-  "last_checked": "2026-12-28 15:42",
-  "next_check": "2026-12-29 09:00",
+  "last_checked": "2026-12-29 15:53",
+  "next_check": "2026-12-30 09:00",
   "last_error": null,
   "benchmarks": [
     {
@@ -1927,7 +1927,7 @@ window.OV3D_DATA = {
     },
     "counts": {
       "methods": 8,
-      "pending": 1
+      "pending": 2
     }
   },
   "supplement": {
@@ -2633,13 +2633,30 @@ window.OV3D_DATA = {
     "papers": 24,
     "unique_papers": 20,
     "results": 51,
-    "pending": 1,
+    "pending": 2,
     "open_vocab": 18,
     "few_label": 1,
     "fully_supervised": 4,
     "transfer_baseline": 1
   },
   "pending": [
+    {
+      "id": "2612.43200",
+      "title": "COS-GS: Cross-View Open-Vocabulary Semantic Gaussian Splatting for UAV Scene Understanding",
+      "arxiv_id": "2612.43200",
+      "url": "https://arxiv.org/abs/2612.43200",
+      "found_at": "2026-12-29 15:53",
+      "keywords": [
+        "open-vocab",
+        "open-vocabulary",
+        "vision-language"
+      ],
+      "venue_hint": "",
+      "tracks": [
+        "ov",
+        "multi_view"
+      ]
+    },
     {
       "id": "2612.17922",
       "title": "Training-Free Open-Vocabulary Dense Mapping with Exchanged Semantic-Geometric Proposal-Verification",
