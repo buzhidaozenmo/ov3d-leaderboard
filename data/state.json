@@ -1,7 +1,7 @@
 {
-  "last_check": "2027-01-01 15:51",
-  "last_success": "2027-01-01 15:51",
-  "next_check": "2027-01-02 09:00",
+  "last_check": "2027-01-02 15:29",
+  "last_success": "2027-01-02 15:29",
+  "next_check": "2027-01-03 09:00",
   "last_error": null,
-  "cursor_arxiv": "2027-01-01"
+  "cursor_arxiv": "2027-01-02"
 }
